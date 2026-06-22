@@ -1,0 +1,8 @@
+/node_modules
+.env
+src/uploads/images/*
+src/uploads/videos/*
+src/uploads/documents/*
+!src/uploads/images/.gitkeep
+!src/uploads/videos/.gitkeep
+!src/uploads/documents/.gitkeep
